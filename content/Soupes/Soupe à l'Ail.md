@@ -1,7 +1,8 @@
 ---
 socialImage: my_images/Garlic-Soup.png
 tags:
-  - JichiUltimati Végétarien
+  - JichiUltimati
+  - Végétarien
 ---
 ## Ingrédients
 

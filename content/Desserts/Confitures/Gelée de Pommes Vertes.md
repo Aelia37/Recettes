@@ -1,5 +1,5 @@
 ---
-socialImage: my_images/
+socialImage: my_images/Not-found.png
 tags:
   - JichiUltimati
 aliases:
