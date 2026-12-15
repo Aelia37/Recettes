@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Soupe-Patate-Saucisse.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -32,3 +33,6 @@ aliases:
 4. Verser le bouillon de poulet, le vinaigre et le laurier. Porter à ébullition.
 5. Ajouter les patates et le chou. Laisser mijoter jusqu'à cuisson des légumes.
 6. Ajouter la saucisse et mijoter quelques minutes.
+
+**Image**
+![](Recettes/static/my_images/Soupe-Patate-Saucisse.png)

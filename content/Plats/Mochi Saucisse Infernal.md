@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Mochi-Saucisse.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -42,3 +43,5 @@ aliases:
 4. Bouillir les gateau de riz 3 minutes. 
 5. Les mélanger à la sauce, garnir et servir.
 
+**Image**
+![](Recettes/static/my_images/Mochi-Saucisse.png)

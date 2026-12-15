@@ -1,7 +1,10 @@
 ---
+tags:
+  - JichiUltimati
 socialImage: my_images/Lemon-Chicken.png
 ---
-
+tags:
+  - JichiUltimati
 ## Ingrédients
 
  **Poulet Frit**
@@ -36,3 +39,6 @@ socialImage: my_images/Lemon-Chicken.png
 7. Presser et zester le citron et cuire la sauce
 
 Harmoniser avec le poulet à l'orange ou pas?
+
+**Image**
+![](Recettes/static/my_images/Lemon-Chicken.png)

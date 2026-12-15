@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -14,3 +15,6 @@ aliases:
 ## Préparation
 
 1. Tremper successivement dans la farine, l’œuf battu et la panko.
+
+**Image**
+![](Recettes/static/my_images/)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Purée-Pois.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -18,3 +19,6 @@ aliases:
 2. Cuire les fèves 5 minutes dans de l'eau salé.
 3. Écraser les patates et les fèves avec la crème fraîche et l'aneth.
 4. Faire fondre les lardons et le salo et servir par dessus la purée.
+
+**Image**
+![](Recettes/static/my_images/Purée-Pois.png)

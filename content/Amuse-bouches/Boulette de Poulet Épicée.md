@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Not-found.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -20,3 +21,6 @@ aliases:
 1. Râper les carottes et tout mélanger.
 2. Faire des boulettes.
 3. Faire frire à feu vif pendant 5 minutes.
+
+**Image**
+![](Recettes/static/my_images/)

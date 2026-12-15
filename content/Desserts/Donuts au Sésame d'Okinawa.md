@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Okinawa-Donut.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -22,3 +23,6 @@ aliases:
 3. Y mélanger l’œuf, le lait et la vanille.
 4. Rajouter le sésame.
 5. Faire frire des cuillerées de pâte à feu vif ~3 minutes.
+
+**Image**
+![](Recettes/static/my_images/Okinawa-Donut.png)

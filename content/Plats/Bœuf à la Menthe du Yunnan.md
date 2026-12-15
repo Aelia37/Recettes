@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/B-Menthe.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -35,3 +36,6 @@ aliases:
 4. Ajouter l'ail et le piment et faire revenir 30 secondes.
 5. Ajouter la sauce et faire réduire.
 6. Sortir du feu et incorporer la menthe par tiers.
+
+**Image**
+![](Recettes/static/my_images/B-Menthe.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Kaju-Pulao.png
 tags:
+  - JichiUltimati
 aliases:
   - Pilaf aux Noix de Cajou
   - Kaju Pulao
@@ -28,3 +29,6 @@ aliases:
 1. Faire revenir les épices dans de l'huile.
 2. Ajouter le gingembre, l'ail et les échalotes. Faire frire.
 3. Ajouter les cajous et le riz. Cuire façon pilaf.
+
+**Image**
+![](Recettes/static/my_images/Kaju-Pulao.png)

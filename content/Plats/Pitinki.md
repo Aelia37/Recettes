@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Pitinki.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -23,3 +24,6 @@ aliases:
 4. Étaler la pâte et couper en 8 carrés.
 5. Mettre la farce sur une moitié du carré et refermer.
 6. Faire frire 2 minutes de chaque coté dans un fond d'huile.
+
+**Image**
+![](Recettes/static/my_images/Pitinki.png)

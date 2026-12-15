@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Tourte-Poulet.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -43,3 +44,6 @@ aliases:
 2. Dans un moule à tarte, placer un disque.
 3. Mettre la farce et couvrir avec l'autre pâte. Percer des trous.
 4. Enfourner 20 minutes à 200°C.
+
+**Image**
+![](Recettes/static/my_images/Tourte-Poulet.png)

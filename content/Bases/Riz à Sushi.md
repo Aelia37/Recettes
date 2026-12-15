@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -20,3 +21,6 @@ aliases:
 3. Laisser reposer 5 minutes hors du feu.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/)

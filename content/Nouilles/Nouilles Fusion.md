@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Dan-Dan-Thai.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -32,3 +33,6 @@ aliases:
 2. Ajouter les épices et les sauces puis faire réduire.
 3. Cuire les nouilles.
 4. Servir sans mélanger le tofu, les nouilles et la sauce.
+
+**Image**
+![](Recettes/static/my_images/Dan-Dan-Thai.png)

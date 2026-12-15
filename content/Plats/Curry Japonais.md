@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Curry-Japonais.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -58,3 +59,6 @@ aliases:
 ## Notes
 
 Utiliser du [[Garam Masala]] (4 cs) à la place de la poudre de curry japonaise si la motivation vous manque.
+
+**Image**
+![](Recettes/static/my_images/Curry-Japonais.png)

@@ -1,6 +1,10 @@
 ---
+tags:
+  - JichiUltimati
 socialImage: my_images/Poivrons-Tomates.png
 ---
+tags:
+  - JichiUltimati
 ## Ingrédients
 
 - [[Tomate]] (1 kg)
@@ -17,3 +21,6 @@ socialImage: my_images/Poivrons-Tomates.png
 2. Faire revenir les onions et l'ail.
 3. Ajouter le bouillon, les épices l'eau et les poivrons.
 4. Mixer
+
+**Image**
+![](Recettes/static/my_images/Poivrons-Tomates.png)

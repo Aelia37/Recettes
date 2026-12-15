@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Poulet-7.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -20,3 +21,6 @@ aliases:
 1. Couper le poulet en petites bouchées et faire mariner >4 heures au frigo.
 2. Cuire 15 minutes au four à 230°C.
 3. Servir avec du citron.
+
+**Image**
+.![](Recettes/static/my_images/Poulet-7.png)

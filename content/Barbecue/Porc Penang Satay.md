@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Penang-Satay.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -36,3 +37,6 @@ aliases:
 1. Découper le porc et le faire mariner >4 heures au frigo.
 2. Embrocher et griller au barbecue. Badigeonner de marinade pendant la cuisson.
 3. Servir avec la sauce et du concombre fais.
+
+**Image**
+![](Recettes/static/my_images/Penang-Satay.png)

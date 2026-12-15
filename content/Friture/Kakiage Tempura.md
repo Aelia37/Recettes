@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Kakiage.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -18,3 +19,6 @@ aliases:
 1. Battre l’œuf puis ajouter la farine et l'eau en mélangeant délicatement.
 2. Mélanger les légumes coupés en fine lamelles à la pâte.
 3. Faire frire à feu vif.
+
+**Image**
+![](Recettes/static/my_images/Kakiage.png)

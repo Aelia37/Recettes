@@ -1,5 +1,6 @@
 ---
 title: Bases
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Soupe-Soja.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -28,3 +29,6 @@ aliases:
 6. Mettre la pâte, le lait de soja et le bouillon à mijoter.
 7. Couper le pain en petits cubes et faire frire dans un fond d'huile d'olive.
 8. Servir la soupe garni des croutons et de persil.
+
+**Image**
+![](Recettes/static/my_images/Soupe-Soja.png)

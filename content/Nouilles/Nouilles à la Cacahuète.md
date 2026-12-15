@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Nouille-Cacahuète.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -28,3 +29,6 @@ aliases:
 1. Cuire les nouilles.
 2. Faire revenir l'ail dans un fond d'huile. Combiner au reste de la sauce.
 3. Garnir et servir.
+
+**Image**
+![](Recettes/static/my_images/Nouille-Cacahuète.png)

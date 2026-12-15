@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -26,3 +27,6 @@ aliases:
 
 1. Découpez les poivrons et le concombre en dés et mélanger au reste.
 2. Garnir avec jus de citron et persil.
+
+**Image**
+![](Recettes/static/my_images/)

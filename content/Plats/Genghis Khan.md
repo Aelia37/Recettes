@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Genghis-Khan.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -36,3 +37,6 @@ aliases:
 ## Notes
 
 Si vous avez un appareil à raclette / à crêpes vous pouvez faire griller les ingrédients à table au lieu de tout cuire en avance..
+
+**Image**
+![](Recettes/static/my_images/Genghis-Khan.png)

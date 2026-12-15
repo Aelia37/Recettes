@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Dan-Dan-Mian.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -37,3 +38,6 @@ aliases:
 3. Cuire les nouilles et blanchir le bok choi.
 4. Toaster le poivre de Sichuan et le pilonner. Mélanger au reste de la sauce.
 5. Concasser les cacahuètes et assembler le plat.
+
+**Image**
+![](Recettes/static/my_images/Dan-Dan-Mian.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Avocat-Tomate.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -18,3 +19,6 @@ aliases:
 ## Préparation
 
 1. Tout mélanger.
+
+**Image**
+![](Recettes/static/my_images/Avocat-Tomate.png)

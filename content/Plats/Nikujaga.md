@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Nikujaga.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -31,3 +32,6 @@ aliases:
 7. Cuire les nouilles à part.
 8. Ajouter les pois et les nouilles pour 30 secondes.
 9. Servir avec du riz.
+
+**Image**
+![](Recettes/static/my_images/Nikujaga.png)

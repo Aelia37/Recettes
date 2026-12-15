@@ -1,8 +1,9 @@
 ---
 comments: false
 reverseSearch: true
-socialImage: 
+socialImage:
 tags:
 aliases:
+  - Gingembre
 ---
 Gingembre Mariné rouge

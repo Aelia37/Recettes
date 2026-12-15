@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Porc-Ananas.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -28,3 +29,6 @@ aliases:
 2. Sauter l'ail et le gingembre, puis ajouter le reste des légumes.
 3. Verser la sauce et la viande.
 4. Garnir et servir.
+
+**Image**
+![](Recettes/static/my_images/Porc-Ananas.png)

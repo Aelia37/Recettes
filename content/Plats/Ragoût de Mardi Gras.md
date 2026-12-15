@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Mardi-Gras.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -41,3 +42,6 @@ aliases:
 2. Faire revenir les aromates (ail, oignons...).
 3. Ajouter les épices et la farine. Cuire quelques minutes.
 4. Déglacer avec le bouillon et ajouter le reste des ingrédients et la viande réservée.
+
+**Image**
+![](Recettes/static/my_images/Mardi-Gras.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Bulgogi.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -33,3 +34,6 @@ aliases:
 1. Râper la poire et mélanger au reste de la marinade.
 2. Fair mariner la viande >2 heures au frigo.
 3. Sauter à feu vif ~3 minutes par côté.
+
+**Image**
+![](Recettes/static/my_images/Bulgogi.png)

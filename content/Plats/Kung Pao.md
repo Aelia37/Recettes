@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Kung-Pao.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -47,3 +48,6 @@ aliases:
 4. Ajouter l'ail et le gingembre. Sauter 30 secondes.
 5. Ajouter la sauce, puis le poireau, puis le poulet et les cacahuètes. 
 6. Épaissir avec de la fécule ou faire réduire la sauce.
+
+**Image**
+![](Recettes/static/my_images/Kung-Pao.png)

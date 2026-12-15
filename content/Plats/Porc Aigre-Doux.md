@@ -1,9 +1,9 @@
 ---
 socialImage: my_images/Porc-Aigre-Doux.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
-
 ## Ingrédients
 
 **Porc Frit**
@@ -28,3 +28,6 @@ aliases:
 2. Sauter les légumes à feu vif.
 3. Verser la sauce et faire réduire.
 4. Remettre le porc, mélanger et servir.
+
+**Image**
+![](Recettes/static/my_images/Porc-Aigre-Doux.png)

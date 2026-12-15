@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Not-found.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -18,3 +19,6 @@ aliases:
 
 1. Griller les aubergines au four ou au barbecue.
 2. Mijoter 2 minutes dans la soupe. 
+
+**Image**
+![](Recettes/static/my_images/)

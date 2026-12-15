@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -21,3 +22,6 @@ aliases:
 1. Hacher finement les légumes et mélanger à la vinaigrette
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/)

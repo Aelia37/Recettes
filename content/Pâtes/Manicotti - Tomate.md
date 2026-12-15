@@ -1,9 +1,9 @@
 ---
 socialImage: my_images/Manicotti.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
-
 ## Ingrédients
 
 - [[Manicotti]] (200 g)
@@ -24,3 +24,6 @@ aliases:
 3. Mélangez le reste des fromages et l’œuf.
 4. Fourrer les manicotti et les mettre dans un plat.
 5. Couvrir de sauce, puis de fromage et faire gratiner.
+
+**Image**
+![](Recettes/static/my_images/Manicotti.png)

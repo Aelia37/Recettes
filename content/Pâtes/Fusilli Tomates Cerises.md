@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Fusilli-Tomates.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -23,3 +24,6 @@ aliases:
 3. Cuire les pâtes dans une casserole séparée et transférer dans la sauce une minute avant la fin de cuisson.
 4. Hors du feu, ajouter la mozzarella et le basilic et mélanger. 
 5. Servir avec du parmesan.
+
+**Image**
+![](Recettes/static/my_images/Fusilli-Tomates.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Poulet-Popcorn.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -41,3 +42,6 @@ aliases:
 1. Chauffer et pilonner le poivre de Sichuan.
 2. Frire le basilic 10 secondes.
 3. Mélanger le poulet à la garniture.
+
+**Image**
+![](Recettes/static/my_images/Poulet-Popcorn.png)

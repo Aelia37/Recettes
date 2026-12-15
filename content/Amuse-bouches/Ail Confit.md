@@ -1,6 +1,8 @@
 ---
-socialImage: my_images/
+socialImage: my_images/Ail-Confit.png
 tags:
+  - JichiUltimati
+  - Végétarien
 aliases:
 ---
 ## Ingrédients
@@ -23,3 +25,6 @@ aliases:
 **Service**
 
 1. Servir à tartiner sur du pain grillé.
+
+**Image**
+![](Recettes/static/my_images/Ail-Confit.png)

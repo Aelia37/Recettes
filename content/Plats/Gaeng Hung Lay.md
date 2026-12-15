@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Gaeng.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -42,3 +43,6 @@ aliases:
 4. Ajouter le garam massala et la pâte de curry. Sauter ~60 secondes.
 5. Déglacer avec le bouillon. Ajouter la viande réservée.
 6. Laisser mijoter jusqu'à ce que la viande soit tendre (> 2 heures)
+
+**Image**
+![](Recettes/static/my_images/Gaeng.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Courgette-Roti.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -31,3 +32,5 @@ aliases:
 2. Sauter face chair vers le bas ~5 minutes dans un fond d'huile.
 3. Enfourner à 180°C pendant 15 minutes.
 
+**Image**
+![](Recettes/static/my_images/Courgette-Roti.png)

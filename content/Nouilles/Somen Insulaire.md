@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Somen-Insulaire.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -19,3 +20,6 @@ aliases:
 1. Chauffer le bouillon.
 2. Cuire les nouilles 1 minutes.
 3. Servir avec la garniture.
+
+**Image**
+![](Recettes/static/my_images/Somen-Insulaire.png)

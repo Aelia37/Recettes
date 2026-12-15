@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Risotto.png
 tags:
+  - JichiUltimati
 aliases:
 ---
 
@@ -26,3 +27,6 @@ aliases:
 6. Bien mélanger.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/Risotto.png)

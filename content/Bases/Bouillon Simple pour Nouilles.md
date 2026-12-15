@@ -1,7 +1,9 @@
 ---
 socialImage: my_images/
 tags:
+  - JichiUltimati
 aliases:
+draft: true
 ---
 ## Ingrédients
 
@@ -17,3 +19,6 @@ aliases:
 1. Chauffer rapidement le mirin pour évaporer l'alcool. Ajouter le reste.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/)

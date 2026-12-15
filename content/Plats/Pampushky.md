@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Pampushky.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
   - Brioche à l'Ail
 ---
@@ -37,3 +38,6 @@ aliases:
 1. Séparer en 10 boules dans un moule beurré.
 2. Cuire 50 minutes à 220°C.
 3. Pilonner l'ail, l'aneth et le sel. Mélanger à l'huile et en badigeonner la brioche.
+
+**Image**
+![](Recettes/static/my_images/Pampushky.png)

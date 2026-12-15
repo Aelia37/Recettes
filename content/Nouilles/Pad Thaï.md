@@ -1,9 +1,9 @@
 ---
 socialImage: my_images/Pad-Woon-Sen.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
-
 ## Ingrédients
 
 **Sauce**
@@ -46,3 +46,6 @@ aliases:
 ## Variations
 
 Remplacez les [[Nouille de Riz]] par des [[Glass Noodle]].
+
+**Image**
+![](Recettes/static/my_images/Pad-Woon-Sen.png)

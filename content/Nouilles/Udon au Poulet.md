@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Udon-Poulet.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -29,3 +30,6 @@ aliases:
 2. Cuire les nouilles.
 3. Bouillir le bouillon. Y ajouter le poireau et cuire ~5 minutes.
 4. Servir les nouilles dans le bouillon garni du poulet et de cébette.
+
+**Image**
+![](Recettes/static/my_images/Udon-Poulet.png)

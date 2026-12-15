@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Not-found.png
-tags: 
+tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -30,3 +31,6 @@ aliases:
 10. Cuire à 180°C pendant 30 minutes.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/)

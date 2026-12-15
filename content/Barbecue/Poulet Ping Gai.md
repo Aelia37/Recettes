@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Ping-Gai.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -31,3 +32,6 @@ aliases:
 2. Laisser reposer au frigo >4 heures.
 3. Griller au barbecue ou au four à 170°C pendant 90 minutes.
 4. Mélanger la sauce et servir.
+
+**Image**
+![](Recettes/static/my_images/Ping-Gai.png)

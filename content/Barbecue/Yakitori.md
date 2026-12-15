@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Yakitori.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -20,3 +21,6 @@ aliases:
 1. Râper finement le gingembre et faire réduire dans la marinade.
 2. Laisser refroidir et faire mariner le poulet et le poireau >30 minutes.
 3. Embrocher et cuire. Badigeonner avec la marinade régulièrement pendant la cuisson.
+
+**Image**
+![](Recettes/static/my_images/Yakitori.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Galette-Patate.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -16,3 +17,6 @@ aliases:
 2. Réduire en purée et mélanger la farine et l’œuf. Laisser refroidir.
 3. Séparer et farcir les galettes avec le fromage.
 4. Frire dans un fond d'huile.
+
+**Image**
+![](Recettes/static/my_images/Galette-Patate.png)

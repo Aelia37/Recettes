@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Not-found.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -41,3 +42,6 @@ aliases:
 1. Revenir l'ail, le gingembre et les oignons dans un fond d'huile.
 2. Ajouter les carottes coupées en tranches fines.
 3. Ajouter la sauce et le porc. Faire réduire.
+
+**Image**
+![](Recettes/static/my_images/)

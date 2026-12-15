@@ -1,9 +1,9 @@
 ---
 socialImage: my_images/Hot-Thai.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
-
 ## Ingrédients
 
 **Poulet**
@@ -35,3 +35,6 @@ aliases:
 ## Remarques
 
 Si possible ajouter 5/6 [[Feuille de Combava]] 
+
+**Image**
+![](Recettes/static/my_images/Hot-Thai.png)

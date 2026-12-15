@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Oyakodon.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -14,6 +15,9 @@ aliases:
 ## Préparation
 
 1. Couper les poulet en cubes et le saisir dans un fond d'huile.
+
+**Image**
+![](Recettes/static/my_images/Oyakodon.png)
 
 **[[Don]]**
 

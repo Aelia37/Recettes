@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Guo-Kui.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -43,3 +44,6 @@ aliases:
 ## Remarques
 
 Si tu en fais beaucoup, n'hésite pas à mettre les premières galettes au four à 50°C pendant que le reste cuit.
+
+**Image**
+![](Recettes/static/my_images/Guo-Kui.png)

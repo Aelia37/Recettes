@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Soupe-Ciboulette.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -23,3 +24,6 @@ aliases:
 2. Battre les œufs et la ciboulette ensemble.
 3. Mijoter le poisson quelques minutes dans le bouillon.
 4. Verser les œufs dans le bouillon et cuire 1 minutes.
+
+**Image**
+![](Recettes/static/my_images/Soupe-Ciboulette.png)

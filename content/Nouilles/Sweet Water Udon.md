@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Sweet-Water.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -27,3 +28,6 @@ aliases:
 4. Toaster et pilonner le poivre de Sichuan.
 5. Pilonner l'ail et le mélanger à la sauce, l'huile de sésame et le lao gan ma.
 6. Mélanger au nouilles et garnir avec la sauce, le poivre et les cacahuètes.
+
+**Image**
+![](Recettes/static/my_images/Sweet-Water.png)

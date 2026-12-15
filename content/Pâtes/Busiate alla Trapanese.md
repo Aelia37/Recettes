@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Trapanese.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -30,3 +31,6 @@ aliases:
 3. Transférer avec le reste du pesto dans un mixer et réduire en purée.
 4. Rajouter l'eau de cuisson et mixer de nouveau.
 5. Servir les pâtes avec la sauce et plus de pecorino.
+
+**Image**
+![](Recettes/static/my_images/Trapanese.png)

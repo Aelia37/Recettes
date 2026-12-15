@@ -1,6 +1,10 @@
 ---
+tags:
+  - JichiUltimati
 socialImage: my_images/Marrons.png
 ---
+tags:
+  - JichiUltimati
 
 ## Ingrédients
 
@@ -14,3 +18,6 @@ socialImage: my_images/Marrons.png
 2. Battre les blancs en neige.
 3. Incorporez la crème de marron et la vanille.
 4. Réfrigérer dans des pots.
+
+**Image**
+![](Recettes/static/my_images/Marrons.png)

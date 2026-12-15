@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Shakshuka-Hongr.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -37,3 +38,5 @@ aliases:
 
 1. Émietter la feta et le persil par dessus le plat et servir avec du pain.
 
+**Image**
+![](Recettes/static/my_images/Shakshuka-Hongr.png)

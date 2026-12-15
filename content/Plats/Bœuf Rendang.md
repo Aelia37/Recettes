@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Rendang.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -45,3 +46,6 @@ aliases:
 4. Écraser la citronnelle et la couper en bâtonnets.
 5. Ajouter la citronnelle, le sucre, le tamarin et la viande.
 6. Laisser mijoter jusqu'à obtenir un curry sec.
+
+**Image**
+![](Recettes/static/my_images/Rendang.png)

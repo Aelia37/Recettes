@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Not-found.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -37,3 +38,6 @@ aliases:
 ## Notes.
    
 Le sucre doit cristalliser et durcir rapidement devenant extrêmement craquant.
+
+**Image**
+![](Recettes/static/my_images/)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/BFC.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -38,3 +39,6 @@ aliases:
 4. Ajouter un peu de la marinade à la farine.
 5. Tremper le poulet dans la farine.
 6. Frire 12 minutes à 170°C
+
+**Image**
+![](Recettes/static/my_images/BFC.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Borek.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -51,3 +52,7 @@ aliases:
 6. Placer les 3 saucisses en spirales dans une cocotte.
 7. Badigeonner avec la mixture d’œufs et mettre au four à 200°C pour 40 minutes.
 8. Servir avec la sauce au yaourt.
+
+
+**Image**
+![](Recettes/static/my_images/Borek.png)

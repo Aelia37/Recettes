@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Poivrons-Miso.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -19,3 +20,6 @@ aliases:
 2. Frire le mirin et le miso dans un peu d'huile pour 1-2 minutes.
 3. Ajouter la menthe haché et les cacahuètes concassées.
 4. Combiner avec les poivrons et servir.
+
+**Image**
+![](Recettes/static/my_images/Poivrons-Miso.png)

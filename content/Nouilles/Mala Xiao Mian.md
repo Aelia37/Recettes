@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Mala-Xiao.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -39,3 +40,6 @@ aliases:
 3. Pilonner l'ail et les cacahuètes séparément.
 4. Cuire les nouilles et blanchir les épinards.
 5. Dans un bol, verser la sauce, puis les nouilles, puis les garnitures.
+
+**Image**
+![](Recettes/static/my_images/Mala-Xiao.png)

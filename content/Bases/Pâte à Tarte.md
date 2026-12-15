@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -22,3 +23,6 @@ aliases:
 3. Ajouter l'eau, le sucre et le sel. Pétrir rapidement.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/)

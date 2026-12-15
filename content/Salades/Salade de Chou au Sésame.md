@@ -1,9 +1,9 @@
 ---
 socialImage: my_images/Salada-Chou-Sésame.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
-
 ## Ingrédients
 
 - [[Chou]] (300 g)
@@ -18,3 +18,6 @@ aliases:
 
 1. Couper finement le les légumes.
 2. Tout mélanger.
+
+**Image**
+![](Recettes/static/my_images/Salada-Chou-Sésame.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Not-found.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -33,3 +34,6 @@ aliases:
 4. Sortir et émietter le porc.
 5. Rajouter la viande, les oignons, le tofu et les gateaux de riz et cuire ~1 minute.
 6. Servir garni de cébette et de carottes en julienne.
+
+**Image**
+![](Recettes/static/my_images/)

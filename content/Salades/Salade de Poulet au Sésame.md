@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Salade-Poulet-Sésame.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -20,3 +21,6 @@ aliases:
 3. Cuire le poulet et l'effilocher.
 4. Toaster les graines de sésames et les pilonner avec la sauce soja et 1 cs de dashi.
 5. Combiner, mélanger et servir avec un peu d'huile de sésame.
+
+**Image**
+![](Recettes/static/my_images/Salade-Poulet-Sésame.png)

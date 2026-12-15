@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/LGBT.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -29,3 +30,6 @@ aliases:
 1. Faire revenir le bacon à feu moyen ou au four à 180°C pendant 20 minutes.
 2. Beurrer et griller le pain à la poêle.
 3. Trancher les tomates et assembler le sandwich.
+
+**Image**
+![](Recettes/static/my_images/LGBT.png)

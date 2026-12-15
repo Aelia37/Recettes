@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Dranyky.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -36,3 +37,6 @@ aliases:
 
 **Sauce**
 1. Pilonner l'ail et le mélanger au yaourt.
+
+**Image**
+![](Recettes/static/my_images/Dranyky.png)

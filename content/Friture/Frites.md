@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Frites.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -16,3 +17,6 @@ aliases:
 5. Assaisonner avec sel et poivre dès la sortie. Laisser reposer sur une grille 5 minutes.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/Frites.png)

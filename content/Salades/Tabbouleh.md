@@ -1,7 +1,9 @@
 ---
 socialImage: my_images/Tabbouleh.png
-tags: 
+tags:
+  - JichiUltimati
 aliases:
+  - Taboulé
 ---
 ## Ingrédients
 
@@ -20,3 +22,6 @@ aliases:
 1. Cuire le boulgour à feu doux dans 2 fois son volume d'eau pendant 8 minutes.
 2. Couvrir hors du feu pendant 5 minutes.
 3. Hacher et mélanger le reste des ingrédients.
+
+**Image**
+![](Recettes/static/my_images/Tabbouleh.png)

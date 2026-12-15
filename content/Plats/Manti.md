@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Manti.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -55,3 +56,6 @@ aliases:
 3. Mijoter >25 minutes.
 4. Verser dans la casserole avec les manti et  remettre au four 10 minutes.
 5. Servir avec la sauce au yaourt.
+
+**Image**
+![](Recettes/static/my_images/Manti.png)

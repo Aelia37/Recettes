@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Kofta.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -40,3 +41,6 @@ aliases:
 2. Mélanger les épices à la farce et laisser reposer >1 heure.
 3. Former les boulettes sur des brochettes et faire griller au barbecue ou dans un fond d'huile.
 4. Préparer la sauce et les accompagnements.
+
+**Image**
+![](Recettes/static/my_images/Kofta.png)

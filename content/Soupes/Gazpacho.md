@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Gazpacho.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -17,3 +18,6 @@ aliases:
 
 1. Tout mixer ensemble.
 2. Rajouter de l'eau pour obtenir la consistence désirée.
+
+**Image**
+![](Recettes/static/my_images/Gazpacho.png)

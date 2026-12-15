@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Adobo.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -25,3 +26,6 @@ aliases:
 3. Faire Mijoter 20 minutes à feu doux.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/Adobo.png)

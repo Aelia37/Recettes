@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Not-found.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -34,3 +35,6 @@ aliases:
 1. Faire revenir l'ail dans un fond d'huile.
 2. Ajouter le saké, mirin et la sauce soja. Faire réduire.
 3. Mélanger les ailes à la sauce et la cébette.
+
+**Image**
+![](Recettes/static/my_images/)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Scotch-Eggs.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -26,3 +27,6 @@ aliases:
 3. Couvrir chaque œuf avec de la farce
 4. Tremper successivement dans la farine, l’œuf battu et la panko.
 5. Frire 5 minutes à 170°C.
+
+**Image**
+![](Recettes/static/my_images/Scotch-Eggs.png)

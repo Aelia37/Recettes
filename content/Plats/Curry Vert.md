@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Curry-Vert.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -41,3 +42,6 @@ aliases:
 2. Cuire la pâte de curry.
 3. Verser le reste des ingrédients et mijoter.
 4. Rajouter le poulet et servir.
+
+**Image**
+![](Recettes/static/my_images/Curry-Vert.png)

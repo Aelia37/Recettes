@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Sukiyaki.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -40,3 +41,6 @@ aliases:
 ## Notes
 
 Si vous n'avez pas de quoi faire la fondue à table, cuisez tout dans une cocotte et servez à table.
+
+**Image**
+![](Recettes/static/my_images/Sukiyaki.png)

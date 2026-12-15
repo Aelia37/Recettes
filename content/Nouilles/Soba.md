@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -32,3 +33,6 @@ aliases:
 **Sauce**
 
 -  Faire chauffer la sauce et la laisser refroidir.
+
+**Image**
+![](Recettes/static/my_images/)

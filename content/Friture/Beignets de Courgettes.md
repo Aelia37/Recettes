@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Beignet-Courgette.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -20,3 +21,6 @@ aliases:
 
 1. Raper la courgette et mélanger à la farine et l’œuf.
 2. Faire frire dans un fond d'huile, quelques minutes de chaque coté.
+
+**Image**
+![](Recettes/static/my_images/Beignet-Courgette.png)

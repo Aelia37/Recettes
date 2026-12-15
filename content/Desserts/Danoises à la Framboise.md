@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Danoises.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -40,3 +41,6 @@ aliases:
 2. Découper les carrés sur deux coins opposés et croiser.
 3. Mettre une cuillère de crème et enfourner 16 minutes à 200°C.
 4. Garnir d'une cuillère de confiture et servir.
+
+**Image**
+![](Recettes/static/my_images/Danoises.png)

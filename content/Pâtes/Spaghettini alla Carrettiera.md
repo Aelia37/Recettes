@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Carrettiera.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -30,3 +31,6 @@ aliases:
 1. Cuire les pates.
 2. Retirer les pâtes 30 secondes avant la fin de cuisson.
 3. Terminer la cuisson dans la sauce.
+
+**Image**
+![](Recettes/static/my_images/Carrettiera.png)

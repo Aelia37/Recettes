@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Not-found.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -49,3 +50,6 @@ aliases:
 
 1. Alterner un étage de pâte avec un étage de crème.
 2. Saupoudrez avec du sucre glace
+
+**Image**
+![](Recettes/static/my_images/)

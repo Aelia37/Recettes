@@ -1,6 +1,10 @@
 ---
+tags:
+  - JichiUltimati
 socialImage: my_images/Thai-Butter.png
 ---
+tags:
+  - JichiUltimati
 ## Ingrédients
 
 - [[Butternut]]
@@ -25,3 +29,6 @@ socialImage: my_images/Thai-Butter.png
 3. Toaster la noix de coco rappée.
 4. Mixer la soupe. Ajouter lait de coco.
 5. Garnir avec lait de coco, coriandre, jus de citron.
+
+**Image**
+![](Recettes/static/my_images/Thai-Butter.png)

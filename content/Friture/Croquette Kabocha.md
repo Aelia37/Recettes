@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Croquette-Kabocha.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -25,3 +26,6 @@ aliases:
 5. Former des pâtés et réfrigérer 2 heures.
 6. Tremper successivement dans la farine, l’œuf battu et la panko.
 7. Faire frire à feu moyen ~4 minutes.
+
+**Image**
+![](Recettes/static/my_images/Croquette-Kabocha.png)

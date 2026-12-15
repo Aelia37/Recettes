@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Amatriciana.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -29,3 +30,6 @@ aliases:
 5. Déglacer avec le vin blanc,. Ajouter le guanciale et la sauce tomate.
 6. Finir de cuire les pâtes dans la sauce.
 7. Servir avec le pecorino.
+
+**Image**
+![](Recettes/static/my_images/Amatriciana.png)

@@ -1,6 +1,10 @@
 ---
+tags:
+  - JichiUltimati
 socialImage: my_images/Lentille-Chorizo.png
 ---
+tags:
+  - JichiUltimati
 ## Ingrédients
 
 - [[Oignon]] (2)
@@ -23,3 +27,6 @@ socialImage: my_images/Lentille-Chorizo.png
 3. Ajoutez les épices et déglacez au vinaigre.
 4. Ajoutez les lentilles et faites mijoter pendant 30 minutes.
 5. Mixer, puis remettre le chorizo.
+
+**Image**
+![](Recettes/static/my_images/Lentille-Chorizo.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Bombay.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -24,3 +25,6 @@ aliases:
 1. Couper et bouillir les patates dans de l'eau salée ~15 minutes.
 2. Sauter les patates dans une bonne dose d'huile et de beurre.
 3. Vers la fin de la cuisson ajouter les épices.
+
+**Image**
+![](Recettes/static/my_images/Bombay.png)

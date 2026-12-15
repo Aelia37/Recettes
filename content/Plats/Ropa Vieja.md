@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Ropa-Vieja.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -41,3 +42,6 @@ aliases:
 **Service**
 
 1. Ajouter la coriandre hors du feu et mélanger avant de servir.
+
+**Image**
+![](Recettes/static/my_images/Ropa-Vieja.png)

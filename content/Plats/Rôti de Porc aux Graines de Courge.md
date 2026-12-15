@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Porc-Graine-Courge.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -31,3 +32,6 @@ aliases:
 3. En enduire le porc, puis le rouler dans les graines.
 4. Remettre le porc dans la cocotte avec le bouillon et enfourner à 215°C pendant 20 minutes.
 5. Réserver le porc et préparer la sauce dans la cocotte.
+
+**Image**
+![](Recettes/static/my_images/Porc-Graine-Courge.png)

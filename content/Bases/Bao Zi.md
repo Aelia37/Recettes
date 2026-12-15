@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Bao.png
-tags: 
+tags:
+  - JichiUltimati
 aliases:
 ---
 
@@ -22,3 +23,6 @@ aliases:
 5. Cuire 15 minutes à la vapeur.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/Bao.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Miso-Carotte.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -19,3 +20,6 @@ aliases:
 
 1. Râper les carottes et couper finement le daikon.
 2. Faire mijoter dans le dashi et le miso 3 minutes.
+
+**Image**
+![](Recettes/static/my_images/Miso-Carotte.png)

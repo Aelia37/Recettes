@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Fèves-Sésame.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -16,3 +17,6 @@ aliases:
 1. Faire griller les fèves 3 minutes dans l'huile de sésame.
 2. Ajouter la sauce soja, le mirin et faire réduire complètement.
 3. Servir avec une pincée de sel de Camargue.
+
+**Image**
+![](Recettes/static/my_images/Fèves-Sésame.png)

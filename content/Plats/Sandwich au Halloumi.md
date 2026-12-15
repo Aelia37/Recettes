@@ -1,9 +1,9 @@
 ---
 socialImage: my_images/Halloumi-Sandwich.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
-
 ## Ingrédients
 
 **Pain**
@@ -28,3 +28,6 @@ aliases:
 2. Mélanger et étaler le spread sur le pain.
 3. Couper et mélanger le reste de la garniture.
 4. Garnir le sandwich.
+
+**Image**
+![](Recettes/static/my_images/Halloumi-Sandwich.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Guacamole.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -21,3 +22,6 @@ aliases:
 1. Hacher tous les légumes finement et mélanger au reste.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/Guacamole.png)

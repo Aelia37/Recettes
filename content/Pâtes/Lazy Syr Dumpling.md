@@ -1,9 +1,9 @@
 ---
 socialImage: my_images/Syr-Dumpling.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
-
 ## Ingrédients
 
 **Dumpling**
@@ -32,3 +32,5 @@ aliases:
 2. Trancher finement les échalotes, couvrir de farine et frire.
 3. Faire revenir avec les boulettes et servir.
 
+**Image**
+![](Recettes/static/my_images/Syr-Dumpling.png)

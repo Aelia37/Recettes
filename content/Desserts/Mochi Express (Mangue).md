@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Mochi-Mangue.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -19,3 +20,6 @@ aliases:
 ## Remarques
 
 Cette recette marchera avec n'importe quelle glace.
+
+**Image**
+![](Recettes/static/my_images/Mochi-Mangue.png)

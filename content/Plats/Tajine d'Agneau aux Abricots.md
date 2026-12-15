@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Tajine.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -38,3 +39,6 @@ aliases:
 ## Notes
 
 Remplacer les abricots/amandes par n'importe quelle combinaison de fruits secs et de noix.
+
+**Image**
+![](Recettes/static/my_images/Tajine.png)

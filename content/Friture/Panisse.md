@@ -1,6 +1,10 @@
 ---
+tags:
+  - JichiUltimati
 socialImage: my_images/Panisse.png
 ---
+tags:
+  - JichiUltimati
  
 ## Ingrédients
 
@@ -15,3 +19,6 @@ socialImage: my_images/Panisse.png
 3. Mijoter jusqu'à avoir des grosses bulles.
 4. Verser dans un moule et réfrigérer >2 heures.
 5. Découpez en bâtonnets et frire a 180°C pour 8 minutes.
+
+**Image**
+![](Recettes/static/my_images/Panisse.png)

@@ -1,6 +1,10 @@
 ---
+tags:
+  - JichiUltimati
 socialImage: my_images/Afro.png
 ---
+tags:
+  - JichiUltimati
 ## Ingrédients (x4)
 
 - [[Oignon Rouge]]
@@ -20,3 +24,6 @@ socialImage: my_images/Afro.png
 1. Faire revenir l'oignon et les piments.
 2. Ajouter le bouillon, le beurre de cacahuètes et le concentré. Porter à ébullition
 3. Rajouter le Kale et mijoter 20 minutes.
+
+**Image**
+![](Recettes/static/my_images/Afro.png)

@@ -1,6 +1,8 @@
 ---
-socialImage: my_images/
+socialImage: my_images/Not-found.png
 tags:
+  - JichiUltimati
+  - Végétarien
 aliases:
 ---
 ## Ingrédients
@@ -18,3 +20,6 @@ aliases:
 3. Fariner et fairer frire dans un fond d'huile quelques minutes de chaque côté.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/)

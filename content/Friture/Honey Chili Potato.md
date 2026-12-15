@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Honey-Chili-Potato.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -44,3 +45,6 @@ aliases:
 6. Ajoutez la sauce, sans fécule. Cuire quelques minutes.
 7. Ajouter la féculé mélangée à de l'eau.
 8. Ajouter le patates et garnir.
+
+**Image**
+![](Recettes/static/my_images/Honey-Chili-Potato.png)

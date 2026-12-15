@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Daikon-Sésame.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -20,3 +21,6 @@ aliases:
 
 1. Râper le nagaimo et préparer la pâte.
 2. Tremper les morceaux de daikon et les faire frire à feu vif.
+
+**Image**
+![](Recettes/static/my_images/Daikon-Sésame.png)

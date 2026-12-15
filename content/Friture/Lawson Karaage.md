@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Lawson-Karaage.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -28,3 +29,6 @@ aliases:
 2. Mélanger le tofu et le reste des ingrédients.
 3. Faire des boulettes et les mettre au congélateur >2 heures.
 4. Rouler les boulettes dans la pâte et frire à feu vif 5 minutes.
+
+**Image**
+![](Recettes/static/my_images/Lawson-Karaage.png)

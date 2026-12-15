@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Boeuf-Mojo.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -26,3 +27,6 @@ aliases:
 1. Presser l'orange et les citrons. Couper l'oignon en fines lamelles.
 2. Mélanger tous les ingrédients et laisser mariner >2 heures au frigo.
 3. Griller au barbecue. Garnir avec de la coriandre et du citron vert.
+
+**Image**
+![](Recettes/static/my_images/Boeuf-Mojo.png)

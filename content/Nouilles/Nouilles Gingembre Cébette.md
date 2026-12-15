@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Nouilles-Gingembre.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -22,3 +23,6 @@ aliases:
 2. Revenir les pousses de bambou dans le Lao Gan Ma à feu doux.
 3. Cuire les nouilles, puis les mélanger à la sauce.
 4. Servir avec le reste.
+
+**Image**
+![](Recettes/static/my_images/Nouilles-Gingembre.png)

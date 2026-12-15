@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Katsudon.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -30,3 +31,6 @@ aliases:
 **[[Don]]**
 
 ![[Don#^prep]]
+
+**Image**
+![](Recettes/static/my_images/Katsudon.png)

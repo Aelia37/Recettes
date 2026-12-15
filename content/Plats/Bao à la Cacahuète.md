@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Bao.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -18,3 +19,7 @@ aliases:
 ## Préparation
 
 ![[Bao Zi#^prep]]
+
+**Image**
+![](Recettes/static/my_images/Bao.png)
+

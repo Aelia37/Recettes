@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Arrosticini.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -22,3 +23,6 @@ aliases:
 2. Mélanger à la marinade. Laisser reposer >2 heures au frigo.
 3. Embrocher et griller au barbecue ~3 minutes de chaque côté.
 4. Badigeonner avec le reste de la marinade.
+
+**Image**
+![](Recettes/static/my_images/Arrosticini.png)

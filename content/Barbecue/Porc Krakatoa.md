@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Krakatoa.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -33,3 +34,6 @@ aliases:
 
 **Le jour-même**
 1. Cuire au barbecue.
+
+**Image**
+![](Recettes/static/my_images/Krakatoa.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -35,3 +36,6 @@ aliases:
 5. Aplatir et faire frire dans l'huile ~3 minutes.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/)

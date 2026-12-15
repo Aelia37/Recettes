@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -20,3 +21,6 @@ aliases:
 5. Cuire à 200° pendant 15 minutes.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/)

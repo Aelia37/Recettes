@@ -1,6 +1,8 @@
 ---
 socialImage: my_images/Not-found.png
-tags: 
+tags:
+  - JichiUltimati
+  - Végétarien
 aliases:
 ---
 ## Ingrédients
@@ -24,3 +26,6 @@ aliases:
 ## Notes
 
 Alternativement, 40 minutes à 210°C (mode grill) feront l'affaire.
+
+**Image**
+![](Recettes/static/my_images/)

@@ -1,6 +1,0 @@
----
-socialImage: 
-tags:
-aliases:
----
-[[Œuf]]

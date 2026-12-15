@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -24,3 +25,6 @@ aliases:
 5. Servir sur le riz. Garnir avec de la cébette.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/)

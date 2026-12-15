@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Rice-Cakes-Red-Dragon.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -31,4 +32,5 @@ aliases:
 4. Verser la sauce et mélanger quelques instants.
 5. Garnir et servir.
 
-
+**Image**
+![](Recettes/static/my_images/Rice-Cakes-Red-Dragon.png)

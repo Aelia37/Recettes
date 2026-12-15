@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Pasta-Fagioli.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -26,3 +27,6 @@ aliases:
 2. Revenir l'ail, l'oignon et le céleri.
 3. Ajouter le concentrée de tomate et le bouillon. Porter à ébullition.
 4. Y faire cuire les pâtes, puis rajouter les haricots, le porc et les épinards.
+
+**Image**
+![](Recettes/static/my_images/Pasta-Fagioli.png)

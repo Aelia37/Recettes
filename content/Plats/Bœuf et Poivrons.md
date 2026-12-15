@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Boeuf-Poivrons.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -31,3 +32,6 @@ aliases:
 5. Faire revenir l'ail et le gingembre rapidement.
 6. Réintroduire les poivrons et le bœuf.
 7. Verser le sésame et la fécule mélanger à un peu d'eau. Mélanger et servir.
+
+**Image**
+![](Recettes/static/my_images/Boeuf-Poivrons.png)

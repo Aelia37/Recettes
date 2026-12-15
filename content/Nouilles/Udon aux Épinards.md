@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Udon-Epinard.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -19,3 +20,6 @@ aliases:
 2. Faire cuire les nouilles dans de l'eau salée.
 3. Chauffer le bouillon, rajouter la sauce soja et les épices.
 4. Bouillir l’œuf 7 minutes. Peler coupe en 2 et servir.
+
+**Image**
+![](Recettes/static/my_images/Udon-Epinard.png)

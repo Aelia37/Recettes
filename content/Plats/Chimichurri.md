@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Chimichurri.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -24,3 +25,7 @@ aliases:
 ## Remarques
 
 Accompagne toutes les viandes grillés et les pièces de bœuf.
+
+
+**Image**
+![](Recettes/static/my_images/Chimichurri.png)

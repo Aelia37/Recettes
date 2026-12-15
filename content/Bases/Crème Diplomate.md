@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Crème-Diplomate.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -25,3 +26,6 @@ aliases:
 7. Monter la crème en chantilly et combiner délicatement.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/Crème-Diplomate.png)

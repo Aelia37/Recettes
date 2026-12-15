@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Laoyou.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -39,3 +40,6 @@ aliases:
 4. Sauter le porc quelques minutes, puis ajouter le douchi et le piment.
 5. Ajouter la soupe la cébette et les pousses de bambous.
 6. Cuire les nouilles et ajouter à la soupe.
+
+**Image**
+![](Recettes/static/my_images/Laoyou.png)

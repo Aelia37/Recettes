@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Poulet-Ciboule.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -22,3 +23,6 @@ aliases:
 2. Sauter l'ail ~30 secondes.
 3. Ajouter la sauce, la ciboulette et le poulet. Réduire.
 4. Servir avec du riz blanc.
+
+**Image**
+![](Recettes/static/my_images/Poulet-Ciboule.png)

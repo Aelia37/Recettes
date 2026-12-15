@@ -1,6 +1,7 @@
 ---
-socialImage: my_images/Confiture Cerise.png
-tags: 
+socialImage: my_images/Confiture-Cerise.png
+tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -45,3 +46,6 @@ aliases:
 ## Notes
 
 Les framboises sont optionnelles. Remplacer la gelée de pommes par de la pectine si besoin.
+
+**Image**
+![](Recettes/static/my_images/Confiture-Cerise.png)

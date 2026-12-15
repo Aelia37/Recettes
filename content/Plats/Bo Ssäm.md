@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Bo-Ssam.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -42,3 +43,6 @@ aliases:
 
 1. Préparer les 2 sauces et cuire le riz.
 2. Pour servir, prendre une feuille de laitue et rouler le riz, le porc et les accompagnements dedans.
+
+**Image**
+![](Recettes/static/my_images/Bo-Ssam.png)

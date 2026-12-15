@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Cabbage-Rolls.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -31,3 +32,6 @@ aliases:
 2. Mélanger la farce et rouler dans les feuilles de chou.
 3. Bouillir le bouillon et y faire mijoter les rolls 15 minutes.
 4. Ajouter les carottes et les haricots et mijoter ~4 minutes.
+
+**Image**
+![](Recettes/static/my_images/Cabbage-Rolls.png)

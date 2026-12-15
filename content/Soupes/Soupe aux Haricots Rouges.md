@@ -1,6 +1,10 @@
 ---
+tags:
+  - JichiUltimati
 socialImage: my_images/Soupe-Haricots.png
 ---
+tags:
+  - JichiUltimati
 ## Ingrédients
 
 - [[Oignon]] (2)
@@ -23,3 +27,6 @@ socialImage: my_images/Soupe-Haricots.png
 2. Ajouter les épices, la moitié des haricots et le bouillon.
 3. Mixer puis ajouter le reste des haricots.
 4. Cuire 15 minutes.
+
+**Image**
+![](Recettes/static/my_images/Soupe-Haricots.png)

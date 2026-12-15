@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Arancini-Ragu.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -49,3 +50,6 @@ aliases:
 2. Prendre une boule de risotto et la fourrer avec la farce.
 3. Tremper successivement dans la farine, l’œuf et la panure.
 4. Frire à 160°C pendant ~5 minutes.
+
+**Image**
+![](Recettes/static/my_images/Arancini-Ragu.png)

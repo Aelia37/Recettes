@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Inarizushi.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -34,3 +35,6 @@ aliases:
 2. Blanchir les poches de tofu 10 secondes.
 3. Mélanger le dashi, la sauce soja et le sucre dans un bol.
 4. Y tremper les poches de soja avant de les fourrer avec le riz.
+
+**Image**
+![](Recettes/static/my_images/Inarizushi.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Okonomiyaki.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -36,3 +37,6 @@ aliases:
 4. Faire cuire la pâte en gros pancake sur un coté à feu moyen.
 5. Placer le bacon sur le pancake avant de le retourner.
 6. Badigeonner de sauce okonomi, de mayonnaise et de flocons de bonite.
+
+**Image**
+![](Recettes/static/my_images/Okonomiyaki.png)

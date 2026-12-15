@@ -1,6 +1,10 @@
 ---
+tags:
+  - JichiUltimati
 socialImage: my_images/Thai-Swett-Potato.png
 ---
+tags:
+  - JichiUltimati
 ## Ingrédients
 
 - [[Carotte]] (2)
@@ -25,3 +29,6 @@ socialImage: my_images/Thai-Swett-Potato.png
 3. Ajouter la pâte de curry et le beurre de cacahuètes. Faire revenir.
 4. Ajouter le bouillon, les légumes et les épices
 5. Mixer.
+
+**Image**
+![](Recettes/static/my_images/Thai-Swett-Potato.png)

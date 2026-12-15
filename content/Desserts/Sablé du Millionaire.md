@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Shortbread-Millionaire.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -40,3 +41,6 @@ aliases:
 2. Faire fondre le reste au bain marie jusqu'à atteindre 48°C.
 3. Mélanger le chocolat réservé hors du feu et verser sur le caramel.
 4. Découper en petits biscuits.
+
+**Image**
+![](Recettes/static/my_images/Shortbread-Millionaire.png)

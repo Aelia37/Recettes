@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -43,3 +44,6 @@ aliases:
 
 
 ^prep-pate
+
+**Image**
+![](Recettes/static/my_images/)

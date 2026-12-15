@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Mafé.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -42,3 +43,6 @@ aliases:
 5. Ajouter le bouillon et le sucre. Porter à ébullition.
 6. Ajouter les patates douces et mijoter ~20 minutes.
 7. Ajouter la viande et les épinards. Cuire quelques minutes.
+
+**Image**
+![](Recettes/static/my_images/Mafé.png)

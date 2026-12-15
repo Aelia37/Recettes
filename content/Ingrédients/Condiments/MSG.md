@@ -1,7 +1,9 @@
 ---
-socialImage: 
+socialImage:
 tags:
 aliases:
+  - Maggie
+  - Bouillon Cube
 reverseSearch: true
 comments: false
 ---

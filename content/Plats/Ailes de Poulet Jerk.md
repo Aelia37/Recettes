@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Jerk.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -26,3 +27,6 @@ aliases:
 
 1. Mariner le poulet >2 heures dans les épices.
 2. Cuire au four à 220°C pendant 30 minutes. tourner et badigeonner à mi-cuisson.
+
+**Image**
+![](Recettes/static/my_images/jerk.png)

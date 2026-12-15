@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Not-found.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -33,3 +34,6 @@ aliases:
 2. Ajouter les tomates et le persil. Cuire ~25 minutes.
 3. Couper les aubergines frites en bâtonnets.
 4. Mélanger à la sauce juste avant de servir.
+
+**Image**
+![](Recettes/static/my_images/)

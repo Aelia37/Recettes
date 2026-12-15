@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Shepherd.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -55,3 +56,6 @@ aliases:
 3. Grater le dessus de la purée avec une fourchette.
 4. Enfourner 25 minutes à 180°C.
 5. Saupoudrer avec le fromage et gratiner quelques minutes en mode grill.
+
+**Image**
+![](Recettes/static/my_images/Shepherd.png)

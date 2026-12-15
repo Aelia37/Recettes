@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Harira.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -46,3 +47,6 @@ aliases:
 6. Ajouter les lentilles et les pois chiches puis mijoter >30 minutes.
 7. Ajouter les cheveux d'ange et les herbes. Cuire 2 minutes.
 8. Servir avec un filet de jus de citron et d'huile d'olive.
+
+**Image**
+![](Recettes/static/my_images/Harira.png)

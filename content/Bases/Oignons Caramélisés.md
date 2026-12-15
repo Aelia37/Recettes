@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -14,3 +15,6 @@ aliases:
 3. Cuire 40 minutes à feu doux en remuant de temps en temps.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/)

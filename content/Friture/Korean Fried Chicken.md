@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/KoreanFC.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -53,3 +54,6 @@ aliases:
 2. Mixer avec le reste de la sauce. Porter à ébullition.
 3. Faire réduire la sauce jusqu'à obtenir un sirop presque caramélisé.
 4. Mélanger le poulet frit à la sauce chaude et garnir de graines de sésame.
+
+**Image**
+![](Recettes/static/my_images/KoreanFC.png)

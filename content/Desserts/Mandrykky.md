@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Mandriky.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -24,3 +25,6 @@ aliases:
 1. Battre les oeufs dans le sucre.
 2. Incorporez le reste. La pâte devrait être assez liquide.
 3. Frire des cuillerées de pâte dans de l'huile à 180°C.
+
+**Image**
+![](Recettes/static/my_images/Mandriky.png)

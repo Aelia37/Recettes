@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Crumble.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -35,3 +36,6 @@ aliases:
 ## Notes
 
 Ajouter des noisettes au crumble si vous en avez, c'est pas mal. Marche avec n'importe quel fruit.
+
+**Image**
+![](Recettes/static/my_images/Crumble.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Goulash.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -39,3 +40,6 @@ aliases:
 **Service**
 
 1. Ajouter la marjolaine 2 minutes avant la fin de cuisson et servir avec du pain noir.
+
+**Image**
+![](Recettes/static/my_images/Goulash.png)

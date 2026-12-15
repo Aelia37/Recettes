@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Thai-Pasta.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -27,3 +28,6 @@ aliases:
 2. Enduire les bâtonnets de courgette de farine et les faire frire.
 3. Préparez la sauce dans un mixer.
 4. Râper les carottes et tout mélanger.
+
+**Image**
+![](Recettes/static/my_images/Thai-Pasta.png)

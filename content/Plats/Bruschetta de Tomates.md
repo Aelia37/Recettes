@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Not-found.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -30,3 +31,6 @@ aliases:
 1. Couper les tomates en gros dés.
 2. Mélanger aux échalotes et au basilic finement hachés.
 3. Servir les tranches généreusement garnies.
+
+**Image**
+![](Recettes/static/my_images/)

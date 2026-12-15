@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Porc-Poireau.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -22,3 +23,6 @@ aliases:
 1. Couper le porc en cubes, l’assaisonner et le fariner.
 2. Sauter le porc, les poivrons et le poireau dans de l'huile.
 3. Mijoter dans le bouillon ~3 minutes.
+
+**Image**
+![](Recettes/static/my_images/Porc-Poireau.png)

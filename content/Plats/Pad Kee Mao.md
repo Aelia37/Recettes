@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Pad-Kee-Mao.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -36,3 +37,6 @@ aliases:
 5. Ajouter le brocoli et les carottes en julienne. Sauter 2 minutes.
 6. Ajouter la sauce et les nouilles. Laisser réduire sans mélanger pour griller les nouilles.
 7. Ajouter les crevettes et le basilic, mélanger rapidement et servir.
+
+**Image**
+![](Recettes/static/my_images/Pad-Kee-Mao.png)

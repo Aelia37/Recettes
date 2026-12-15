@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Stifado.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -42,3 +43,6 @@ aliases:
 **[[Ragoût]]**
 
 ![[Ragoût#^prep]]
+
+**Image**
+![](Recettes/static/my_images/Stifado.png)

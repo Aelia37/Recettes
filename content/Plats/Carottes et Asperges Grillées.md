@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Not-found.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -21,4 +22,6 @@ aliases:
 ## Notes
 
 Prendre des carottes fines (typiquement celles vendues en botte).
-   
+
+**Image**
+![](Recettes/static/my_images/)

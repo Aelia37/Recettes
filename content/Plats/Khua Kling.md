@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Khua.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -25,3 +26,6 @@ aliases:
 1. Sauter la pâte de curry.
 2. Ajouter le porc et cuire à feu vif.
 3. Ajouter le sucre, la sauce et les feuilles.
+
+**Image**
+![](Recettes/static/my_images/Khua.png)

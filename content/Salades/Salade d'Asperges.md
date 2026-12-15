@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Asperge-Sésame.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -17,3 +18,6 @@ aliases:
 2. Toaster le sésame ~45 secondes.
 3. Couper les asperges et mélanger avec le reste des ingrédients.
 4. Servir tiède ou froid.
+
+**Image**
+![](Recettes/static/my_images/Asperge-Sésame.png)

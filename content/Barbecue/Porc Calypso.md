@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Porc-Calypso.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -22,3 +23,6 @@ aliases:
 
 1. Faire mariner le porc pendant >6 heures.
 2. Faire griller au barbecue ~6 minutes par côté.
+
+**Image**
+![](Recettes/static/my_images/Porc-Calypso.png)

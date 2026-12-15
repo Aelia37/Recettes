@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Poulet-Orange.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -49,3 +50,6 @@ aliases:
 3. Ajouter le jus d'orange et le reste des ingrédients.
 4. Faire réduire et épaissir avec de la fécule.
 5. Mélanger le poulet à la sauce. Servir garni de cébette.
+
+**Image**
+![](Recettes/static/my_images/Poulet-Orange.png)

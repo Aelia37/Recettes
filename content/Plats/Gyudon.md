@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Gyudon.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -31,3 +32,6 @@ aliases:
 1. Porter la sauce à ébullition.
 2. Rajouter les oignons, puis les tranches de bœuf par dessus.
 3. Garnir et servir.
+
+**Image**
+![](Recettes/static/my_images/Gyudon.png)

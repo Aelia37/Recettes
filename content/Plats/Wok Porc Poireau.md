@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Wok-Porc-Poireau.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -34,3 +35,6 @@ aliases:
 5. Ajouter la viande et sauter 2 minutes.
 6. Ajouter les légumes et sauter ~4 minutes.
 7. Mélanger la sauce au plat hors du feu.
+
+**Image**
+![](Recettes/static/my_images/Wok-Porc-Poireau.png)

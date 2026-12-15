@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Spaghetti-Assassina.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -30,3 +31,6 @@ aliases:
 2. Couvrir à peine les pâte de sauce. Laisser évaporer.
 3. Remuer et laisser frire à nouveau.
 4. Répéter jusqu'à épuisement de la sauce.
+
+**Image**
+![](Recettes/static/my_images/Spaghetti-Assassina.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Napolitan.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -25,3 +26,6 @@ aliases:
 2. Ajouter l'ail et revenir 2 minutes.
 3. Ajouter le beurre, le basilic, le parmesan râpé et les pâtes.
 4. Mélanger Rapidement puis servir.
+
+**Image**
+![](Recettes/static/my_images/Napolitan.png)

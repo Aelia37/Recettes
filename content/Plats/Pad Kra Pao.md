@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Pad-Kra.png
 tags:
+  - JichiUltimati
 aliases:
 ---
 
@@ -31,3 +32,6 @@ aliases:
 3. (Optionnel) Se faire frire un œuf.
 4. Combiner la sauce et l'ajouter.
 5. Mélanger le basilic avant de servir.
+
+**Image**
+![](Recettes/static/my_images/Pad-Kra.png)

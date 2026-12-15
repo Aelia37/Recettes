@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Croquette-Riz.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -25,3 +26,6 @@ aliases:
 4. Former des pâtés puis laisser au frigo >30 minutes.
 5. Tremper successivement dans la farine, l’œuf battu et la panko.
 6. Frire 3 minutes à 175°C.
+
+**Image**
+![](Recettes/static/my_images/Croquette-Riz.png)

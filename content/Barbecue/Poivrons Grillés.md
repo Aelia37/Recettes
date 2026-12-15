@@ -1,6 +1,8 @@
 ---
 socialImage: my_images/Poivrons-Grillés.png
-tags: 
+tags:
+  - JichiUltimati
+  - Végétarien
 aliases:
 ---
 ## Ingrédients
@@ -22,3 +24,6 @@ aliases:
 ## Notes
 
 Alternativement, 40 minutes à 210°C (mode grill) feront l'affaire.
+
+**Image**
+![](Recettes/static/my_images/Poivrons-Grillés.png)

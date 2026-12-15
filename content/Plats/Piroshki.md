@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Piroshki.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -33,3 +34,6 @@ aliases:
 5. Séparer en 10 et farcir avec 2 cs de farce .
 6. Laisser reposer 30 minutes.
 7. Badigeonner avec l’œuf et cuire 25 minutes à 200°C
+
+**Image**
+![](Recettes/static/my_images/Piroshki.png)

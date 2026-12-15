@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Not-found.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -44,3 +45,5 @@ aliases:
 
 1. Émietter la feta et le persil par dessus le plat et servir avec du pain.
 
+**Image**
+![](Recettes/static/my_images/)

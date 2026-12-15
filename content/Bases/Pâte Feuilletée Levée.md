@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -42,3 +43,6 @@ aliases:
 7. Étaler et replier la pâte en trois. Laisser reposer au frigo >30 minutes.
 8. Répéter cette opération trois fois.
 ^prep-pate
+
+**Image**
+![](Recettes/static/my_images/)

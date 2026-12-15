@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Bao.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -35,3 +36,6 @@ aliases:
 ## Notes
 
 Ajouter 1 ou 2 cs de [[Chili Oil]] à l'envie.
+
+**Image**
+![](Recettes/static/my_images/Bao.png)

@@ -1,9 +1,9 @@
 ---
 socialImage: my_images/Ramen-Butternut.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
-
 ## Ingrédients
 
 **Bouillon**
@@ -36,3 +36,6 @@ aliases:
 ## Remarques
 
 Si vos champignons sont secs, les réhydrater à l'eau chaude d'abord et verser le jus dans le bouillon.
+
+**Image**
+![](Recettes/static/my_images/Ramen-Butternut.png)

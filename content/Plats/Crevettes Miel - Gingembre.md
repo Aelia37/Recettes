@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Crevette-Miel.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -27,3 +28,6 @@ aliases:
 3. Revenir l'ail et le gingembre dans un fond d'huile.
 4. Ajouter le reste de la sauce, les crevettes et réduire.
 5. Servir garni de cébette.
+
+**Image**
+![](Recettes/static/my_images/Crevette-Miel.png)

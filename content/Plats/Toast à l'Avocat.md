@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Toast-Avocat.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -32,3 +33,6 @@ aliases:
 **Toast**
 
 1. Griller le pain. Mettre l'avocat. Mettre la garniture.
+
+**Image**
+![](Recettes/static/my_images/Toast-Avocat.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Fettuccine-Burro.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -17,3 +18,6 @@ aliases:
 3. Cuire les pâtes puis les verser dans un saladier avec le beurre.
 4. Mélanger en saupoudrant le parmesan en 2 fois.
 5. ~~Survivre au cholestérol~~
+
+**Image**
+![](Recettes/static/my_images/Fettuccine-Burro.png)

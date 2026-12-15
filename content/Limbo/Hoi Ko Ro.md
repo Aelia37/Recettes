@@ -1,9 +1,9 @@
 ---
 socialImage: my_images/Hoi.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
-
 ## Ingrédients
 
 **Stir-Fry**
@@ -28,3 +28,6 @@ aliases:
 3. Faire sauter à la suite les poivrons, le chou et le porc.
 4. Ajouter la cébette et l'ail et après 30 secondes la sauce.
 5. Remettre les légumes et mélanger brièvement.
+
+**Image**
+![](Recettes/static/my_images/Hoi.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Aubergine-Poivrons-Miso.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -26,3 +27,6 @@ aliases:
 2. Sauter l'ail et le gingembre ~30 sec.
 3. Couper les aubergines en bâtonnets et sauter ~5 minutes.
 4. Verser la sauce, les poivrons et faire réduire.
+
+**Image**
+![](Recettes/static/my_images/Aubergine-Poivrons-Miso.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Menchi-Katsu.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -27,3 +28,6 @@ aliases:
 1. Mélanger la farce rigoureusement. Laisser reposer 10 minutes.
 2. Tremper successivement dans la farine, l’œuf battu et la panko.
 3. Faire frire 3 minutes à 175°C.
+
+**Image**
+![](Recettes/static/my_images/Menchi-Katsu.png)

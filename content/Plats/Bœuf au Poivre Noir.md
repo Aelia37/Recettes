@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Boeuf-Poivre.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -49,3 +50,7 @@ aliases:
 2. Sauter la viande dans un fond d'huile et réserver.
 3. Sauter rapidement les aromates, puis ajouter la pâte de poivre.
 4. Ajouter un filet d'eau et le saké. Épaissir avec la fécule.
+
+
+**Image**
+![](Recettes/static/my_images/Boeuf-Poivre.png)

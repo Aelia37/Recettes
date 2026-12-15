@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Saucisse-Citronelle.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -42,3 +43,6 @@ aliases:
 1. Mélanger tous les ingrédients à la main et former des saucisses.
 2. Faire griller ou revenir à la poêle à feu vif.
 3. Servir avec les accompagnement. Rouler comme un nem.
+
+**Image**
+![](Recettes/static/my_images/Saucisse-Citronelle.png)

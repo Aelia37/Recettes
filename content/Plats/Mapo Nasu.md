@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Mapo-Nasu.png
 tags:
+  - JichiUltimati
 aliases:
 ---
 
@@ -32,3 +33,6 @@ aliases:
 4. Ajouter ensuite la cébette et le doubanjiang.
 5. Ajouter le bouillon et le reste de la sauce.
 6. Ajouter les aubergines et laissez réduire 5 minutes.
+
+**Image**
+![](Recettes/static/my_images/Mapo-Nasu.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Minestrone-Romagnola.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -31,3 +32,6 @@ aliases:
 ## Notes
 
 Rajouter des croûtes de parmesan qui traînent pour donner du goût au bouillon.
+
+**Image**
+![](Recettes/static/my_images/Minestrone-Romagnola.png)

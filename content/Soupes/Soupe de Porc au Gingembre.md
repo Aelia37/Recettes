@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Soupe-Porc-Gingembre.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -22,3 +23,6 @@ aliases:
 2. Couper en tranches fines.
 3. Râper le gingembre et porter le bouillon à ébullition.
 4. Introduire le porc et la blette. Cuire ~2 minutes.
+
+**Image**
+![](Recettes/static/my_images/Soupe-Porc-Gingembre.png)

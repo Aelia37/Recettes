@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Porc-Hakka.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -31,3 +32,6 @@ aliases:
 2. Préparer la pâte dans un bol.
 3. Tremper le porc dans la pâte et faire frire à 160°C.
 4. Blanchir les haricots dans de l'eau bouillante ~2 minutes.
+
+**Image**
+![](Recettes/static/my_images/Porc-Hakka.png)

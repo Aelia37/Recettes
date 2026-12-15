@@ -1,9 +1,9 @@
 ---
 socialImage: my_images/Salade-Concombre.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
-
 ## Ingrédients
 
 - [[Chou]] (1/4)
@@ -15,3 +15,6 @@ aliases:
 ## Préparation
 
 1. Trancher les légumes finement et combiner.
+
+**Image**
+![](Recettes/static/my_images/Salade-Concombre.png)

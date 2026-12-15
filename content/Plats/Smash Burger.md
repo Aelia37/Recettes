@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Smash-Burger.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -43,3 +44,6 @@ aliases:
 3. Retourner, mettre une tranche de fromage.
 4. Ajouter une cuillère d'eau autour des burger et couvrir ~30 secondes.
 5. Sortir les steaks du feu et assembler le burger.
+
+**Image**
+![](Recettes/static/my_images/Smash-Burger.png)

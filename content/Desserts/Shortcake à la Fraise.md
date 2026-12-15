@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Shortcake-Fraise.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -33,3 +34,5 @@ aliases:
 
 ![[Crème Fouettée#^prep]]
 
+**Image**
+![](Recettes/static/my_images/Shortcake-Fraise.png)

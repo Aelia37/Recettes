@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Varenyky.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
   - Pierogi
 ---
@@ -44,3 +45,6 @@ aliases:
 
 1. Couper les onions en dés et les mélanger à la farine.
 2. Faire frire dans le salo.
+
+**Image**
+![](Recettes/static/my_images/Varenyky.png)

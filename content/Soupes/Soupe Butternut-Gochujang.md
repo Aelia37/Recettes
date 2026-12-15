@@ -1,6 +1,10 @@
 ---
+tags:
+  - JichiUltimati
 socialImage: my_images/Gochujang-Butternut.png
 ---
+tags:
+  - JichiUltimati
 ## Ingrédients
 
 - [[Butternut]]
@@ -19,3 +23,6 @@ socialImage: my_images/Gochujang-Butternut.png
 2. Faire revenir l'onion et l'ail.
 3. Combiner avec du bouillon, de l'eau, le gochujang et le lait de coco.
 4. Mixer et laisser mijoter 15 minutes.
+
+**Image**
+![](Recettes/static/my_images/Gochujang-Butternut.png)

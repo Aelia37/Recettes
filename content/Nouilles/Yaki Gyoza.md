@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Yaki-Gyoza.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -47,3 +48,5 @@ aliases:
 3. Sauter dans un fond d'huile pendant 5 minutes.
 4. Ajouter 2 cs d'eau, couvrir et laisser cuire pendant 2 minutes.
 
+**Image**
+![](Recettes/static/my_images/Yaki-Gyoza.png)

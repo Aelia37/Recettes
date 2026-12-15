@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Manchurien.png
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -41,3 +42,6 @@ aliases:
 2. Sauter les légumes rapidement.
 3. Ajouter la sauce et faire réduire.
 4. Remettre la viande et servir.
+
+**Image**
+![](Recettes/static/my_images/Manchurien.png)

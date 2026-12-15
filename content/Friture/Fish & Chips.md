@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Fish-Chips.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -37,3 +38,6 @@ aliases:
 3. Sécher le poisson avec du sopalin. Rouler dans le dredge. Tremper dans la pâte.
 4. Frire 6 minutes à 175°C. 
 5. Laisser reposer sur une grille ~5 minutes.
+
+**Image**
+![](Recettes/static/my_images/Fish-Chips.png)

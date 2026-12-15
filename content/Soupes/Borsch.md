@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Borsch.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -28,3 +29,6 @@ aliases:
 3. Cuire les patates et le laurier dans le bouillon pedant 25 minutes.
 4. Ajouter le reste des ingrédients au bouillon et laisser mijoter.
 5. Servir avec de la crème fraîche et de l'aneth.
+
+**Image**
+![](Recettes/static/my_images/Borsch.png)

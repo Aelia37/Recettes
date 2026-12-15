@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Tikka.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -42,3 +43,6 @@ aliases:
 4. Ajouter le concentré de tomate et cuire ~1 minute.
 5. Ajouter le bouillon et laisser mijoter ~10 minutes.
 6. Remettre le poulet quelques minutes et servir avec la garniture.
+
+**Image**
+![](Recettes/static/my_images/Tikka.png)

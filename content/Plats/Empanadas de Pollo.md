@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Empanadas.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -41,3 +42,5 @@ aliases:
 4. Étaler et farcir les pâtons.
 5. Cuire à 190°C pour 35 minutes au four ou frire 5 minutes à 170°C.
 
+**Image**
+![](Recettes/static/my_images/Empanadas.png)

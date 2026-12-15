@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Kitsune.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -25,3 +26,6 @@ aliases:
 1. Blanchir les poches de tofu pendant 20 secondes.
 2. Faire revenir le tofu, les champignons dans le bouillon quelques minutes.
 3. Cuire les nouilles et servir garni de cébette.
+
+**Image**
+![](Recettes/static/my_images/Kitsune.png)

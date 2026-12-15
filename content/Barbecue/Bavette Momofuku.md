@@ -1,6 +1,7 @@
 ---
-socialImage: my_images/
+socialImage: my_images/Not-found.png
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -26,3 +27,6 @@ aliases:
 1. Mariner la bavette au frigo pour >8 heures.
 2. Griller au barbecue.
 3. Servir avec du riz, le kimchi et la sauce.
+
+**Image**
+![](Recettes/static/my_images/)

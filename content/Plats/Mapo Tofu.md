@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Mapo-Tofu.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -46,3 +47,6 @@ aliases:
 4. Ajouter le bouillon et le tofu. Mijoter ~8 minutes.
 5. Chauffer et pilonner le poivre du Sichuan.
 6. Servir le mapo tofu garni avec la cébette et le poivre.
+
+**Image**
+![](Recettes/static/my_images/Mapo-Tofu.png)

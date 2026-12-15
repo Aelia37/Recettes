@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Bao-Hoisin.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -36,3 +37,6 @@ aliases:
 **Service**
 
 1. Ouvrir chaque pâton, mettre une cuillère de sauce, une tranche de porc et du concombre.
+
+**Image**
+![](Recettes/static/my_images/Bao-Hoisin.png)

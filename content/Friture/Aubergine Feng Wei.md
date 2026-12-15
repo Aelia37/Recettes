@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Fengwei.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -36,3 +37,6 @@ aliases:
 2. Ajouter les poivrons et les épices. Sauter ~1 minute.
 3. Ajouter les aubergines, la sauce et le sucre. Sauter quelques instants.
 4. Mélanger la coriandre hors du feu et servir.
+
+**Image**
+![](Recettes/static/my_images/Fengwei.png)

@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Chausson.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -39,3 +40,6 @@ aliases:
 1. Séparer la pâte en 6 et étaler. Farcir chaque pâton et refermer.
 2. Badigeonner avec un œuf. 
 3. Enfourner 25 minutes à 200°C.
+
+**Image**
+![](Recettes/static/my_images/Chausson.png)

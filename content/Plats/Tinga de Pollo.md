@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Tinga.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -43,3 +44,6 @@ aliases:
 1. Réchauffer les haricots rouges à la poêle quelques minutes.
 2. Frire (ou enfourner à 200°C pour 10 minutes) les tortillas.
 3. Garnir et servir.
+
+**Image**
+![](Recettes/static/my_images/Tinga.png)

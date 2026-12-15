@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Corn-Dog.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -24,3 +25,6 @@ aliases:
 2. Incorporez l'eau et les œufs. Laisser reposer >1 heure.
 3. Embrocher les saucisses. Tremper dans la pâte puis la panure.
 4. Faire frire à 160°C pendant quelques minutes.
+
+**Image**
+![](Recettes/static/my_images/Corn-Dog.png)

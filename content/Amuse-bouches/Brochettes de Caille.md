@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Brochette-Caille.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 
@@ -29,3 +30,6 @@ aliases:
 3. Préparer les boulettes  en les mélangeant délicatement.
 4. Séparer en 16 boulettes et les faire frire dans un fond d'huile.
 5. Embrocher les œufs et les boulettes. Napper avec la sauce.
+
+**Image**
+![](Recettes/static/my_images/Brochette-Caille.png)

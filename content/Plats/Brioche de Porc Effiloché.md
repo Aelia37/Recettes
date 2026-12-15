@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Porc-Effiloché.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -54,3 +55,7 @@ aliases:
 
 - [[Pampushky]] marche très bien comme brioche pour le burger.
 - N'importe quel pain complet marchera bien aussi.
+
+
+**Image**
+![](Recettes/static/my_images/Porc-Effiloché.png)

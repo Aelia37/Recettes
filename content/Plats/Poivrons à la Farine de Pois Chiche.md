@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Besan.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -20,3 +21,6 @@ aliases:
 1. Faire revenir les poivrons et les oignons dans de l'huile d'olive.
 2. Ajouter la farine de pois chiche et les épices. Laisser frire dans l'huile.
 3. Rajouter un peu d'eau et mélanger jusqu'à évaporation.
+
+**Image**
+![](Recettes/static/my_images/Besan.png)

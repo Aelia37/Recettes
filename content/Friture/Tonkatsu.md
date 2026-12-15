@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Tonkatsu.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -40,3 +41,6 @@ aliases:
 ## Notes
 
 Peut aussi se faire avec du [[Poulet|Blanc de Poulet]] (Chikin Katsu)
+
+**Image**
+![](Recettes/static/my_images/Tonkatsu.png)

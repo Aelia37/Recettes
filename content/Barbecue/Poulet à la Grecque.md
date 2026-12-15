@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Poulet-Grec.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -37,3 +38,6 @@ aliases:
 2. Faire griller au barbecue le poulet et les échalotes.
 3. Fouetter ensemble les ingrédients pour la feta.
 4. Servir garni d'olives vertes.
+
+**Image**
+![](Recettes/static/my_images/Poulet-Grec.png)

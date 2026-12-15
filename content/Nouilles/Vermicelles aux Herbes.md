@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Vermicelles-Herbes.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -25,3 +26,6 @@ aliases:
 1. Cuire les nouilles.
 2. Hacher et mélanger les pousses d'ail à une cc de sel et laisser macérer 20 minutes.
 3. Presser le jus et mélanger les herbes au reste de la sauce.
+
+**Image**
+![](Recettes/static/my_images/Vermicelles-Herbes.png)

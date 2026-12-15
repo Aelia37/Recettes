@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/
 tags:
+  - JichiUltimati
 aliases:
 ---
 ## Ingrédients
@@ -17,3 +18,6 @@ aliases:
 2. Fouetter jusqu'à obtenir des pics.
 
 ^prep
+
+**Image**
+![](Recettes/static/my_images/)

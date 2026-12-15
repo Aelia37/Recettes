@@ -1,6 +1,7 @@
 ---
 socialImage: my_images/Yan-Mian.png
-tags: 
+tags:
+  - JichiUltimati 
 aliases:
 ---
 ## Ingrédients
@@ -23,3 +24,6 @@ aliases:
 
 1. Cuire les nouilles et mélanger à la sauce sur le feu 10 secondes.
 2. Garnir et servir.
+
+**Image**
+![](Recettes/static/my_images/Yan-Mian.png)
