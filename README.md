@@ -21,4 +21,8 @@ Quartz v4 features a from-the-ground rewrite focusing on end-user extensibility 
 
 FolderContent uses PageListImage.tsx instead of PageList.tsx
 
-Le script python est là pour mettre my_images devant social image quand je l'oublie.
+Le script python est là pour mettre my\_images devant social image quand je l'oublie.
+
+Update après publication d'une recette avec $bash script.sh.
+
+Preview site en local avec $bash run\_local.sh

@@ -23,7 +23,8 @@ export const sharedPageComponents: SharedLayout = {
   ],
   footer: Component.Footer({
     links: {
-      GitHub: "https://github.com/JichiUltimati/Recettes",
+      GitHub: "https://github.com/Aelia37/Recettes",
+      "GitHub Source": "https://github.com/JichiUltimati/Recettes",
       "Quartz GitHub": "https://github.com/jackyzha0/quartz",
       "Discord Community": "https://discord.gg/cRFFHYye7t",
     },
@@ -45,13 +46,13 @@ export const defaultContentPageLayout: PageLayout = {
     Component.Darkmode(),
     Component.DesktopOnly(Component.Explorer({
       folderClickBehavior: "link",
-      filterFn: (node) => node.name !== "Ingrédients",
+      filterFn: (node) => node.name !== "Ingrédients" && node.name !== "Recettes",
     })),
   ],
   right: [
     Component.MobileOnly(Component.Explorer({
       folderClickBehavior: "link",
-      filterFn: (node) => node.name !== "Ingrédients",
+      filterFn: (node) => node.name !== "Ingrédients" && node.name !== "Recettes",
     })),
     // Component.Graph(),
     Component.DesktopOnly(Component.TableOfContents()),
@@ -69,13 +70,13 @@ export const defaultListPageLayout: PageLayout = {
     Component.Darkmode(),
     Component.DesktopOnly(Component.Explorer({
       folderClickBehavior: "link",
-      filterFn: (node) => node.name !== "Ingrédients",
+      filterFn: (node) => node.name !== "Ingrédients" && node.name !== "Recettes",
     })),
   ],
   right: [
     Component.MobileOnly(Component.Explorer({
       folderClickBehavior: "link",
-      filterFn: (node) => node.name !== "Ingrédients",
+      filterFn: (node) => node.name !== "Ingrédients" && node.name !== "Recettes",
     })),
   ],
 }
