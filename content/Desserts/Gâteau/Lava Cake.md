@@ -26,3 +26,11 @@ aliases:
 
 **Image**
 ![](Recettes/static/my_images/Lava-Cake.png)
+
+## Comment
+
+Réalisé le 17/12/2026, sans le café. Environ 30 min de préparation (mais en faisant autre chose).
+10 min de cuisson pour les ramequins, 6 min pour le moule en silicone.
+Un poil trop cuit, faire plutôt 9 min pour les ramequins. Silicone bon. Moins fariner les moules.
+
+![](Recettes/static/my_images/Lava-Cake-2.jpg)
